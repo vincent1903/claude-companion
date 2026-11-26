@@ -59,9 +59,10 @@ _THEME_MAP = {
 
 def _model_label(model_id: str) -> str:
     labels = {
-        "claude-haiku-4-5-20251001": _("Claude Haiku 4.5 (fast, economical)"),
-        "claude-sonnet-4-6": _("Claude Sonnet 4.6 (balanced)"),
-        "claude-opus-4-7": _("Claude Opus 4.7 (most powerful)"),
+        "claude-haiku-5-5": _("Claude Haiku 5.5 (fast, economical)"),
+        "claude-sonnet-5-5": _("Claude Sonnet 5.5 (balanced)"),
+        "claude-opus-5-5": _("Claude Opus 5.5 (advanced)"),
+        "claude-fable-5-2": _("Claude Fable 5.2 (most powerful)"),
     }
     return labels.get(model_id, model_id)
 
@@ -370,7 +371,7 @@ class QuickWindow(Adw.ApplicationWindow):
 
         tokens_row = Adw.SpinRow.new_with_range(256, 16384, 256)
         tokens_row.set_title(_("Max tokens per response"))
-        tokens_row.set_value(self.cfg.get("max_tokens", 4096))
+        tokens_row.set_value(self.cfg.get("max_tokens", quick_config.DEFAULT_MAX_TOKENS))
         model_group.add(tokens_row)
         page.add(model_group)
 

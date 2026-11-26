@@ -18,17 +18,20 @@ msgstr "Frag etwas…"
 msgid "Ask Claude"
 msgstr "Claude fragen"
 
-msgid "Claude Haiku 4.5 (fast, economical)"
-msgstr "Claude Haiku 4.5 (schnell, günstig)"
+msgid "Claude Haiku 5.5 (fast, economical)"
+msgstr "Claude Haiku 5.5 (schnell, günstig)"
 
 msgid "Claude model"
 msgstr "Claude-Modell"
 
-msgid "Claude Opus 4.7 (most powerful)"
-msgstr "Claude Opus 4.7 (am leistungsfähigsten)"
+msgid "Claude Opus 5.5 (advanced)"
+msgstr "Claude Opus 5.5 (fortgeschritten)"
 
-msgid "Claude Sonnet 4.6 (balanced)"
-msgstr "Claude Sonnet 4.6 (ausgewogen)"
+msgid "Claude Fable 5.2 (most powerful)"
+msgstr "Claude Fable 5.2 (am leistungsfähigsten)"
+
+msgid "Claude Sonnet 5.5 (balanced)"
+msgstr "Claude Sonnet 5.5 (ausgewogen)"
 
 msgid "Dark"
 msgstr "Dunkel"
@@ -83,3 +86,9 @@ msgstr "Design"
 
 msgid "You"
 msgstr "Du"
+
+msgid "Claude declined to answer this request."
+msgstr "Claude hat die Beantwortung dieser Anfrage abgelehnt."
+
+msgid "Reply cut off — raise max tokens in Preferences."
+msgstr "Antwort abgeschnitten — erhöhen Sie die maximale Tokenzahl in den Einstellungen."

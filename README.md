@@ -13,7 +13,7 @@ Window, which doesn't work under GNOME Wayland.
 
 - GNOME Shell search provider (`org.gnome.Shell.SearchProvider2`)
 - Streaming responses with Markdown rendering (bold, italic, code, lists, headings…)
-- Model picker (Haiku 4.5 / Sonnet 4.6 / Opus 4.7)
+- Model picker (Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2)
 - Light / dark / automatic theme
 - UI in English, French, German, Spanish, Italian (and Claude's reply language follows)
 - Configurable system prompt and `max_tokens`

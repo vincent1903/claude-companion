@@ -29,6 +29,11 @@
   <content_rating type="oars-1.1" />
 
   <releases>
+    <release version="0.2.0" date="2026-11-26">
+      <description>
+        <p>Modèles Claude Haiku 5.5, Sonnet 5.5, Opus 5.5 et Fable 5.2 ; gestion des refus et des réponses tronquées.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-05-19">
       <description>
         <p>Première version : SearchProvider GNOME + chat streaming, rendu Markdown, réglages utilisateur.</p>

@@ -38,15 +38,18 @@ msgid "Dark"
 msgstr ""
 
 #: src/window.py:56
-msgid "Claude Haiku 4.5 (fast, economical)"
+msgid "Claude Haiku 5.5 (fast, economical)"
 msgstr ""
 
 #: src/window.py:57
-msgid "Claude Sonnet 4.6 (balanced)"
+msgid "Claude Sonnet 5.5 (balanced)"
 msgstr ""
 
 #: src/window.py:58
-msgid "Claude Opus 4.7 (most powerful)"
+msgid "Claude Opus 5.5 (advanced)"
+msgstr ""
+
+msgid "Claude Fable 5.2 (most powerful)"
 msgstr ""
 
 #: src/window.py:116
@@ -119,4 +122,10 @@ msgstr ""
 
 #: src/window.py:366
 msgid "Max tokens per response"
+msgstr ""
+
+msgid "Claude declined to answer this request."
+msgstr ""
+
+msgid "Reply cut off — raise max tokens in Preferences."
 msgstr ""
